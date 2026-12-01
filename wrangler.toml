@@ -5,5 +5,5 @@ compatibility_date = "2026-12-01"
 keep_vars = true
 
 [[kv_namespaces]]
-binding = "KV"			#KV绑定名默认不可修改
-id = "f3fce1d0472648dba76a68698268ee1f"	
+binding = "KV"
+id = "f3fce1d0472648dba76a68698268ee1f"
